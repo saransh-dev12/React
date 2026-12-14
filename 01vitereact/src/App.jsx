@@ -1,9 +1,13 @@
-
+import Chai from  "./chai"
 function App() {
-
+  const username = 'Something'
   return (
-    <h1>Chai aur react with Vite | Saransh Pandey</h1>
-  )
+    <>
+    <Chai/>
+      <h1>chai aur react {username}</h1>
+      <p>test para</p>
+      </>
+    )
 }
 
 export default App
